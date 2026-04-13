@@ -1,0 +1,16 @@
+# 编译生成的最终文件与中间件（绝对不能传）
+build/
+*.bin
+*.elf
+*.map
+
+# VS Code 本地环境配置（防止覆盖队友的路径，这就是你刚才报错的元凶）
+.vscode/
+
+# 本地生成的系统配置文件（通常包含绝对路径）
+sdkconfig
+sdkconfig.old
+
+# Python 虚拟环境（如果有）
+venv/
+.env/
